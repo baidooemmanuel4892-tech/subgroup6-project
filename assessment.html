@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assessment - Mensuration</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background-color: #f8fafc;
+      color: #334155;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0f766e 0%, #0284c7 100%);
+      color: white;
+      text-align: center;
+      padding: 40px 20px 30px;
+      box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+      margin-top: 8px;
+    }
+
+    nav {
+      background-color: #0f172a;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      padding: 12px 10px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #cbd5e1;
+      text-decoration: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+
+    nav a:hover, nav a.active {
+      background-color: #0284c7;
+      color: white;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 8px;
+      margin-bottom: 25px;
+      box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+      border-top: 4px solid #0f766e;
+    }
+
+    .form-wrapper {
+      position: relative;
+      width: 100%;
+      background: #ffffff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+      margin: 20px 0;
+    }
+
+    .form-wrapper iframe {
+      width: 100%;
+      height: 950px;
+      border: none;
+    }
+
+    .nav-buttons-container {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 30px;
+      margin-bottom: 20px;
+      gap: 10px;
+    }
+
+    .nav-btn {
+      padding: 12px 20px;
+      font-weight: bold;
+      text-decoration: none;
+      background-color: #0284c7;
+      color: white;
+      border-radius: 5px;
+      display: inline-block;
+      transition: background-color 0.2s ease;
+    }
+
+    .nav-btn:hover {
+      background-color: #0369a1;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Lesson Assessment & Evaluation</h1>
+    <p>Test your mastery with our embedded interactive quiz</p>
+  </header>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="content.html">Lesson Content</a>
+    <a href="interactive.html">Interactive Learning</a>
+    <a href="practice.html">Practice Activities</a>
+    <a href="assessment.html" class="active">Assessment</a>
+  </nav>
+
+  <div class="container">
+    
+    <div class="card">
+      <h2 style="margin-top: 0; color: #0f766e;">Online Knowledge Check</h2>
+      <p>Complete the embedded quiz below. Once submitted, click <strong>"View Score"</strong> inside the form window to see your final score and detailed answer explanations!</p>
+    </div>
+
+    <!-- Embedded Google Form Container -->
+    <div class="form-wrapper">
+      <iframe 
+        src="https://docs.google.com/forms/d/e/1FAIpQLSfXGWH4iyi8cJxPMR4eSns6rs77Cbj_nebuIoHALzLIKmdlVw/viewform?embedded=true" 
+        width="100%" 
+        height="950" 
+        frameborder="0" 
+        marginheight="0" 
+        marginwidth="0">
+        Loading assessment quiz…
+      </iframe>
+    </div>
+
+    <!-- Page Navigation Buttons -->
+    <div class="nav-buttons-container">
+      <a href="practice.html" class="nav-btn">&laquo; Previous: Practice Activities</a>
+      <a href="index.html" class="nav-btn">Return to Home &raquo;</a>
+    </div>
+
+    <hr style="border: none; border-top: 1px solid #cbd5e1; margin: 40px 0;">
+<!-- Pedagogical Alignment -->
+    <div class="card" style="border-top-color: #0284c7;">
+      <h2 style="margin-top: 0; color: #0284c7;">Assessment Breakdown & Pedagogical Alignment</h2>
+      
+      <h3>1. Assessment for Learning (AfL)</h3>
+      <p>Formative guidance is provided via collapsible hints on the <em>Practice Activities</em> page, allowing students to diagnose and correct mistakes during active problem-solving.</p>
+
+      <h3>2. Assessment as Learning (AaL)</h3>
+      <p>Self-monitoring is facilitated through real-time interactive manipulation in 3D GeoGebra tools and instant answer review on this quiz.</p>
+
+      <h3>3. Assessment of Learning (AoL)</h3>
+      <p>Summative evaluation is captured via this embedded Google Forms assessment, recording student mastery against target success criteria.</p>
+    </div>
+
+  </div>
+
+  <footer style="text-align: center; padding: 20px; background-color: #0f172a; color: #94a3b8; margin-top: 40px;">
+    <p>&copy; 2026 ICTD 361 Group Project | Designed for Mathematics Education</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lesson Content - Mensuration</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>Lesson Content: Surface Area of Spheres & Hemispheres</h1>
+    <p>Understanding 3D Geometry and Formulas</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="content.html" class="active">Lesson Content</a>
+    <a href="interactive.html">Interactive Learning</a>
+    <a href="practice.html">Practice Activities</a>
+    <a href="assessment.html">Assessment</a>
+  </nav>
+
+  <div class="container">
+    <h2>1. Introduction to Spheres & Hemispheres</h2>
+    <p>A <strong>Sphere</strong> is a perfectly round three-dimensional geometric object where every point on its surface is equidistant from its center point (radius <em>r</em>).</p>
+    <p>A <strong>Hemisphere</strong> is exactly half of a sphere, created when a plane cuts a sphere directly through its center. It consists of a curved surface and a flat circular base.</p>
+
+    <h2>2. Key Formulas & Mathematical Notation</h2>
+    <p>Below is a summary of surface area formulas required for SHS Mensuration. (Assume &pi; &approx; 3.142 or 22/7):</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Solid Shape</th>
+          <th>Surface Area Type</th>
+          <th>Mathematical Formula</th>
+          <th>Variables</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Sphere</strong></td>
+          <td>Total Surface Area (TSA)</td>
+          <td>A = 4&pi;r<sup>2</sup></td>
+          <td><em>r</em> = radius</td>
+        </tr>
+        <tr>
+          <td><strong>Hemisphere (Open)</strong></td>
+          <td>Curved Surface Area (CSA)</td>
+          <td>CSA = 2&pi;r<sup>2</sup></td>
+          <td><em>r</em> = radius</td>
+        </tr>
+        <tr>
+          <td><strong>Hemisphere (Solid / Closed)</strong></td>
+          <td>Total Surface Area (TSA)</td>
+          <td>TSA = 2&pi;r<sup>2</sup> + &pi;r<sup>2</sup> = 3&pi;r<sup>2</sup></td>
+          <td><em>r</em> = radius</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>3. Geometric Visualizations</h2>
+    <p>Examine the visual representations of a sphere and a solid hemisphere below:</p>
+
+    <div style="display: flex; justify-content: space-around; flex-wrap: wrap; margin: 20px 0;">
+      <!-- Sphere Diagram -->
+      <div style="text-align:center;">
+        <h3>Sphere</h3>
+        <svg width="200" height="200" viewBox="0 0 200 200">
+          <circle cx="100" cy="100" r="80" fill="#ccfbf1" stroke="#0f766e" stroke-width="3" />
+          <ellipse cx="100" cy="100" rx="80" ry="25" fill="none" stroke="#0f766e" stroke-width="2" stroke-dasharray="5,5" />
+          <line x1="100" y1="100" x2="180" y2="100" stroke="#14b8a6" stroke-width="3" />
+          <text x="135" y="90" font-weight="bold" fill="#0f766e">r</text>
+          <circle cx="100" cy="100" r="4" fill="#0f766e" />
+        </svg>
+      </div>
+
+      <!-- Solid Hemisphere Diagram -->
+      <div style="text-align:center;">
+        <h3>Solid Hemisphere</h3>
+        <svg width="200" height="200" viewBox="0 0 200 200">
+          <path d="M 20 100 A 80 80 0 0 0 180 100 Z" fill="#ccfbf1" stroke="#0f766e" stroke-width="3" />
+          <ellipse cx="100" cy="100" rx="80" ry="25" fill="#14b8a6" opacity="0.5" stroke="#0f766e" stroke-width="2" />
+          <line x1="100" y1="100" x2="180" y2="100" stroke="#0f766e" stroke-width="3" />
+          <text x="135" y="90" font-weight="bold" fill="#0f766e">r</text>
+          <circle cx="100" cy="100" r="4" fill="#0f766e" />
+        </svg>
+      </div>
+    </div>
+
+    <h2>4. Key Conceptual Distinction</h2>
+    <div class="card">
+      <p><strong>Important Note:</strong> Students frequently make mistakes by assuming a hemisphere's total area is simply half of a sphere (2&pi;r<sup>2</sup>).
+Always remember that a <em>solid hemisphere</em> has an extra flat base area equal to &pi;r<sup>2</sup>, making its Total Surface Area <strong>3&pi;r<sup>2</sup></strong>!</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 ICTD 361 Group Project | Designed for Mathematics Education</p>
+  </footer>
+
+</body>
+</html>

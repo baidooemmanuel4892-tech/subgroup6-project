@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practice Activities - Mensuration</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>Practice Activities & Worked Examples</h1>
+    <p>Test your understanding of sphere & hemisphere surface area calculations</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="content.html">Lesson Content</a>
+    <a href="interactive.html">Interactive Learning</a>
+    <a href="practice.html" class="active">Practice Activities</a>
+    <a href="assessment.html">Assessment</a>
+  </nav>
+
+  <div class="container">
+    <h2>Worked Examples & Practice Questions</h2>
+    <p>Work out the solutions on paper, then click the buttons to reveal helpful hints and full worked solutions. (Take &pi; = 22/7 unless stated otherwise).</p>
+
+    <!-- Question 1 -->
+    <div class="card">
+      <h3>Question 1</h3>
+      <p>Calculate the surface area of a sphere with a radius of 7 cm.</p>
+      <button onclick="toggleElement('hint1')">Show Hint</button>
+      <button onclick="toggleElement('sol1')">Show Solution</button>
+      
+      <div id="hint1" class="collapsible-content">
+        <strong>Hint:</strong> Use the formula A = 4&pi;r<sup>2</sup>, where r = 7 cm.
+      </div>
+      <div id="sol1" class="collapsible-content">
+        <strong>Solution:</strong><br>
+        A = 4 &times; (22 / 7) &times; (7)<sup>2</sup><br>
+        A = 4 &times; (22 / 7) &times; 49<br>
+        A = 4 &times; 22 &times; 7 = <strong>616 cm<sup>2</sup></strong>.
+      </div>
+    </div>
+
+    <!-- Question 2 -->
+    <div class="card">
+      <h3>Question 2</h3>
+      <p>Find the Curved Surface Area (CSA) of a hemisphere with a radius of 14 cm.</p>
+      <button onclick="toggleElement('hint2')">Show Hint</button>
+      <button onclick="toggleElement('sol2')">Show Solution</button>
+      
+      <div id="hint2" class="collapsible-content">
+        <strong>Hint:</strong> Curved surface area of a hemisphere is CSA = 2&pi;r<sup>2</sup>.
+      </div>
+      <div id="sol2" class="collapsible-content">
+        <strong>Solution:</strong><br>
+        CSA = 2 &times; (22 / 7) &times; (14)<sup>2</sup><br>
+        CSA = 2 &times; (22 / 7) &times; 196<br>
+        CSA = 2 &times; 22 &times; 28 = <strong>1232 cm<sup>2</sup></strong>.
+      </div>
+    </div>
+
+    <!-- Question 3 -->
+    <div class="card">
+      <h3>Question 3</h3>
+      <p>Calculate the Total Surface Area (TSA) of a solid hemisphere of radius 7 cm.</p>
+      <button onclick="toggleElement('hint3')">Show Hint</button>
+      <button onclick="toggleElement('sol3')">Show Solution</button>
+      
+      <div id="hint3" class="collapsible-content">
+        <strong>Hint:</strong> Total surface area of a solid hemisphere includes its base: TSA = 3&pi;r<sup>2</sup>.
+      </div>
+      <div id="sol3" class="collapsible-content">
+        <strong>Solution:</strong><br>
+        TSA = 3 &times; (22 / 7) &times; (7)<sup>2</sup><br>
+        TSA = 3 &times; (22 / 7) &times; 49<br>
+        TSA = 3 &times; 22 &times; 7 = <strong>462 cm<sup>2</sup></strong>.
+      </div>
+    </div>
+
+    <!-- Question 4 -->
+    <div class="card">
+      <h3>Question 4</h3>
+      <p>If the surface area of a sphere is 154 cm<sup>2</sup>, find its radius. (Take &pi; = 22/7)</p>
+      <button onclick="toggleElement('hint4')">Show Hint</button>
+      <button onclick="toggleElement('sol4')">Show Solution</button>
+      
+      <div id="hint4" class="collapsible-content">
+        <strong>Hint:</strong> Set 4&pi;r<sup>2</sup> = 154 and solve for r.
+      </div>
+      <div id="sol4" class="collapsible-content">
+        <strong>Solution:</strong><br>
+        4 &times; (22 / 7) &times; r<sup>2</sup> = 154<br>
+        (88 / 7) &times; r<sup>2</sup> = 154<br>
+        r<sup>2</sup> = (154 &times; 7) / 88 = 12.25<br>
+        r = &radic;(12.25) = <strong>3.5 cm</strong>.
+      </div>
+    </div>
+<!-- Question 5 -->
+    <div class="card">
+      <h3>Question 5</h3>
+      <p>A hemispherical bowl has a diameter of 20 cm. Find its outer curved surface area in terms of &pi;.</p>
+      <button onclick="toggleElement('hint5')">Show Hint</button>
+      <button onclick="toggleElement('sol5')">Show Solution</button>
+      
+      <div id="hint5" class="collapsible-content">
+        <strong>Hint:</strong> Radius r = diameter / 2 = 10 cm. Use CSA = 2&pi;r<sup>2</sup>.
+      </div>
+      <div id="sol5" class="collapsible-content">
+        <strong>Solution:</strong><br>
+        r = 10 cm<br>
+        CSA = 2 &times; &pi; &times; (10)<sup>2</sup><br>
+        CSA = 2 &times; 100 &times; &pi; = <strong>200&pi; cm<sup>2</sup></strong>.
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function toggleElement(id) {
+      var elem = document.getElementById(id);
+      if (elem.style.display === "block") {
+        elem.style.display = "none";
+      } else {
+        elem.style.display = "block";
+      }
+    }
+  </script>
+
+  <footer>
+    <p>&copy; 2026 ICTD 361 Group Project | Designed for Mathematics Education</p>
+  </footer>
+
+</body>
+</html>

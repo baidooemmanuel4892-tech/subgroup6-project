@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - Mensuration (Sphere & Hemisphere)</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Modern Styling Overrides */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background-color: #f8fafc;
+      color: #334155;
+    }
+
+    header {
+      background-color: #ffffff;
+      color: #475569;
+      text-align: center;
+      padding: 50px 20px 40px;
+      box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+      border-bottom: 2px solid #e2e8f0;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+      letter-spacing: -0.5px;
+      color: #000000; /* Header font color set to black */
+      font-weight: 800;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #475569;
+      margin-top: 10px;
+    }
+
+    nav {
+      background-color: #0f172a;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      padding: 12px 10px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #cbd5e1;
+      text-decoration: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+
+    nav a:hover, nav a.active {
+      background-color: #0284c7;
+      color: white;
+    }
+
+    .hero-banner {
+      background: #ffffff;
+      border-left: 6px solid #0284c7;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 10px 15px -3px rgba(0,0,0,0.05);
+      margin-bottom: 25px;
+    }
+
+    .hero-banner h2 {
+      margin-top: 0;
+      color: #0f766e;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .feature-card {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+      border-top: 4px solid #0f766e;
+    }
+
+    .feature-card h3 {
+      margin-top: 0;
+      color: #0284c7;
+      font-size: 1.1rem;
+    }
+
+    .project-info-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+
+    .project-info-table th, .project-info-table td {
+      padding: 12px;
+      text-align: left;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .project-info-table th {
+      background-color: #f1f5f9;
+      color: #0f172a;
+      width: 30%;
+    }
+
+    .cta-container {
+      display: flex;
+      justify-content: center;
+      margin: 40px 0 20px;
+    }
+
+    .cta-btn {
+      padding: 14px 28px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      text-decoration: none;
+      background: linear-gradient(135deg, #0284c7 0%, #0f766e 100%);
+      color: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(2, 132, 199, 0.3);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .cta-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 15px rgba(2, 132, 199, 0.4);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Mensuration: Surface Area of Spheres & Hemispheres</h1>
+    <p>An Interactive Learning Platform for Senior High School Mathematics</p>
+  </header>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="content.html">Lesson Content</a>
+    <a href="interactive.html">Interactive Learning</a>
+    <a href="practice.html">Practice Activities</a>
+    <a href="assessment.html">Assessment</a>
+  </nav>
+
+  <div class="container" style="max-width: 1000px; margin: 30px auto; padding: 0 20px;">
+    
+    <!-- Hero Banner -->
+    <div class="hero-banner">
+      <h2>Welcome to Interactive Geometry!</h2>
+      <p style="font-size: 1.05rem; line-height: 1.6;">
+        Mastering 3D shapes doesn't have to be abstract. This web platform offers Senior High School (SHS) students an engaging, visual approach to understanding, deriving, and calculating the <strong>Surface Area of Spheres and Hemispheres</strong>.
+      </p>
+    </div>
+<!-- Features / Learning Objectives -->
+    <h2 style="color: #0f172a; margin-top: 35px;">Core Learning Pillars</h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <h3>1. Conceptual Theory</h3>
+        <p>Explore step-by-step formula derivations with clear visual diagrams.</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>2. 3D Visualization</h3>
+        <p>Manipulate real 3D models using interactive GeoGebra applets.</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>3. Guided Practice</h3>
+        <p>Solve structured problems with collapsible step-by-step hints.</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>4. Instant Evaluation</h3>
+        <p>Complete self-marking quizzes with immediate score breakdown.</p>
+      </div>
+    </div>
+
+    <!-- Project Meta Information -->
+    <div class="card" style="background: white; padding: 25px; border-radius: 8px; margin-top: 30px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);">
+      <h2 style="margin-top: 0; color: #0f766e;">Project & Group Information</h2>
+      <table class="project-info-table">
+        <tr>
+          <th>Course Code:</th>
+          <td>ICTD 361</td>
+        </tr>
+        <tr>
+          <th>Topic:</th>
+          <td>Surface Area of Spheres and Hemispheres (Mensuration)</td>
+        </tr>
+        <tr>
+          <th>Group:</th>
+          <td>Group 5 (Subgroup 6)</td>
+        </tr>
+        <tr>
+          <th>Target Audience:</th>
+          <td>SHS Mathematics Students</td>
+        </tr>
+      </table>
+    </div>
+
+    <!-- Primary Action Button -->
+    <div class="cta-container">
+      <a href="content.html" class="cta-btn">Start Lesson: Lesson Content &rarr;</a>
+    </div>
+
+  </div>
+
+  <footer style="text-align: center; padding: 20px; background-color: #0f172a; color: #94a3b8; margin-top: 40px;">
+    <p>&copy; 2026 ICTD 361 Group Project | Designed for Mathematics Education</p>
+  </footer>
+
+</body>
+</html>
